@@ -1,0 +1,46 @@
+MOROSITOS V2 - PWA
+==================
+
+Contenido
+  index.html              la aplicación
+  manifest.webmanifest    datos de instalación (nombre, colores, íconos)
+  sw.js                   service worker (modo sin conexión)
+  icons/                  logo en todos los tamaños
+
+IMPORTANTE: una PWA solo se puede instalar si se sirve por HTTPS
+(o desde localhost). Abrir index.html con doble clic NO la instala.
+
+Cómo publicarla (gratis, cualquiera de estas)
+  - Netlify Drop: entra a app.netlify.com/drop y arrastra esta carpeta.
+  - GitHub Pages: sube la carpeta a un repositorio y activa Pages.
+  - Cloudflare Pages / Vercel: sube la carpeta como sitio estático.
+
+Probarla en tu PC antes de publicar
+  cd carpeta-de-la-pwa
+  python3 -m http.server 8080
+  y abre http://localhost:8080 en Chrome.
+
+Instalarla
+  - Android/Chrome o PC: botón "Instalar app" (abajo a la derecha) o menú del navegador.
+  - iPhone/iPad (Safari): Compartir > Añadir a pantalla de inicio.
+
+Sin conexión
+  La primera vez hay que abrirla con internet para que se guarden Tailwind,
+  Font Awesome y las fuentes. Después funciona sin conexión. La tasa BCV se
+  actualiza solo con internet; sin conexión se usa la última guardada.
+
+Actualizaciones
+  Cada vez que edites index.html, cambia VERSION en sw.js (por ejemplo 'v2')
+  para que los dispositivos descarguen la versión nueva.
+
+
+CONFIGURACIÓN (engranaje ⚙ arriba a la derecha)
+  - Nombre de la bodega: barra superior, recibos y estados de cuenta en PDF.
+  - 4 temas de color: Océano, Violeta, Atardecer y Selva.
+  - Apariencia: Claro, Oscuro o Auto. Todo se guarda en el dispositivo.
+
+
+ACTIVACIÓN
+  La app pide un código XXXXX-XXXXX-XXXXX-XXXXX-XXXXX al abrirse por primera vez.
+  Cada dispositivo guarda su activación. La app no contiene los códigos, solo sus huellas.
+  Los códigos están en el archivo codigos-activacion.txt (guárdalo en privado; no lo subas con la app).
